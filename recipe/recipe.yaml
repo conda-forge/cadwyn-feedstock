@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: cadwyn
-  version: "9.2.1"
+  version: "9.2.3"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/cadwyn-${{ version }}.tar.gz
-  sha256: efa350eee2a829e7dc051691868c10b204ea5d7bf04e9a399b0fdbad480dc6ef
+  sha256: c27bbb6cc246f44cbb483b73227713850fbb63a4473769832f97d0392f371add
 
 build:
   number: 0
